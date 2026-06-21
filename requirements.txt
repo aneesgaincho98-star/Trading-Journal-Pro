@@ -5,3 +5,4 @@ streamlit-calendar
 streamlit-option-menu
 Pillow
 numpy
+reportlab
