@@ -5,4 +5,3 @@ streamlit-calendar
 streamlit-option-menu
 Pillow
 numpy
-sqlite3
